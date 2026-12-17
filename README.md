@@ -2,20 +2,22 @@
 ![](https://komarev.com/ghpvc/?username=erdalturk&color=blue)
 <div align="center">
  <a href="https://github.com/erdalturk">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=500&center=true&vCenter=true&width=435&lines=%f0%9f%93%a3+Erdal+Türk+%f0%9f%93%a3;%f0%9f%92%bb+Software+Developer+%f0%9f%92%bb;Welcome+To+My+Profile+%f0%9f%91%8b" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=500&center=true&vCenter=true&width=520&lines=%f0%9f%93%a3+Erdal+T%C3%BCrk+%f0%9f%93%a3;Business+%26+Data+Analytics;Software+Development" alt="Typing SVG" />
  </a>
 </div>
 
 <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExczQ3eTdzdjQzaGxxbGRjdnQzZjFiazQ1bG84ZHU2Y2FtaTRwOW15bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VOvpPTMFiVPXDHpq9v/giphy.gif" alt="Coding" width=200 height=200 align="right">
 
 
-<h3 align="left">&nbsp; A passionate Web3 developer from Türkiye</h3>
+<h3 align="left">&nbsp; MIS | Business & Data Analytics | Software Development</h3>
 
-- 🌱 I’m currently learning **C# and Python**
+- 🔭 Focus: **Business Analysis, Data Analytics & Decision Support Systems**
 
-- 📫 How to reach me **@erdalturkofficial**
+- 🛠️ Tech Stack: **Python (Pandas, Scikit-learn, Streamlit), SQL, C# (.NET / ASP.NET Core), Git**
 
-- ⚡ Fun fact **I think I am lifelong learner**
+- 📫 How to reach me: **@erdalturkofficial**
+
+- ⚡ Fun fact: **Lifelong learner**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -49,7 +51,7 @@
   <p align="center">
   <a>
     <img heigth="160" width="182" src="./assets/Bird%20Wing%20Bottom%20Left.png">
-      <img align="center" src="https://github-readme-stats.vercel.app/api?username=erdalturk&theme=material-palenight&hide_border=false&include_all_commits=false&count_private=false" alt="CagatayAkkas" />
+      <img align="center" src="https://github-readme-stats.vercel.app/api?username=erdalturk&theme=material-palenight&hide_border=false&include_all_commits=false&count_private=false" alt="Erdal Türk" />
     <img heigth="160" width="182" src="./assets/Bird%20Wing%20Bottom%20Right.png">
   </a>
 </p>
@@ -62,7 +64,7 @@
  <p align="center">
   <a>
     <img heigth="160" width="182" src="./assets/Bird%20Wing%20Left.png">
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=erdalturk&theme=material-palenight&hide_border=false" alt="CagatayAkkas" width="55%" />
+    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=erdalturk&theme=material-palenight&hide_border=false" alt="Erdal Türk" width="55%" />
     <img heigth="160" width="182" src="./assets/Bird%20Wing%20Right.png">
   </a>
 </p>
@@ -76,7 +78,7 @@
   <p align="center">
   <a>
     <img heigth="160" width="182" src="./assets/GitHub%20Mascot%20Pixel.gif">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erdalturk&theme=material-palenight&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="CagatayAkkas" />
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erdalturk&theme=material-palenight&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Erdal Türk" />
     <img heigth="160" width="182" src="./assets/GitHub%20Mascot%20Pixel.gif">
   </a>
 </p>
